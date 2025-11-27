@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Selfwork Rubrica</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="./index.css">
+</head>
+<body>
+    <header class="container mt-3">
+        <div class="row">
+            <div class="col-12">
+                <h1 class="text-center">Selfwork Rubrica</h1>
+            </div>
+        </div>
+    </header>
+
+    <main class="container-fluid mt-4">
+        <div class="row">
+            <!-- COLONNA SINISTRA - BOTTONI -->
+            <div class="col-12 col-md-2 d-flex flex-column align-items-start">
+                <button class="btn btn-custom my-2" id="showContactsBtn">Mostra Contatti</button>
+                <button class="btn btn-custom my-2" id="addContactsBtn">Aggiungi Contatto</button>
+            </div>
+
+            <!-- COLONNA DESTRA - CONTATTI AL CENTRO -->
+            <section class="col-12 col-md-10 d-flex flex-column align-items-center">
+                <h3 class="text-center">Contatti in Rubrica</h3>
+                <!-- QUI STAMPEREMO I CONTATTI -->
+                <div id="contactsWrapper" class="contacts-wrapper mt-3"></div>
+                <div class="addContacts">
+                    <div class="input-group mb-3 d-none">
+                        <input type="text" id="nameInput" class="form-control" placeholder="Nome" aria-label="Username">
+                    </div>
+                    <div class="input-group mb-3 d-none">
+                        <input type="number" id="numberInput" class="form-control" placeholder="Number" aria-label="Username">
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://kit.fontawesome.com/c312c8dabb.js" crossorigin="anonymous"></script>
+    <script src="./main.js"></script>
+</body>
+</html>
